@@ -1,0 +1,13 @@
+{
+	"$schema": "https://openapi.vercel.sh/vercel.json",
+	"rewrites": [
+		{
+			"source": "/",
+			"destination": "https://web.sohanscript.workers.dev/"
+		},
+		{
+			"source": "/:path*",
+			"destination": "https://web.sohanscript.workers.dev/:path*"
+		}
+	]
+}
